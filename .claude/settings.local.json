@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vitepress *)",
+      "Bash(node -e \"console.log\\(require\\('./node_modules/vitepress/package.json'\\).version\\)\")",
+      "mcp__chrome-devtools__new_page",
+      "mcp__chrome-devtools__list_pages",
+      "mcp__chrome-devtools__take_screenshot",
+      "mcp__chrome-devtools__list_console_messages",
+      "mcp__chrome-devtools__navigate_page",
+      "mcp__chrome-devtools__take_snapshot",
+      "WebSearch",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "mcp__chrome-devtools__wait_for",
+      "mcp__chrome-devtools__evaluate_script",
+      "mcp__chrome-devtools__list_network_requests",
+      "mcp__chrome-devtools__click",
+      "Skill(ui-ux-pro-max)",
+      "Bash(python3 *)"
+    ]
+  }
+}
